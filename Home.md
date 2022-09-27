@@ -28,5 +28,5 @@
   2. Search for BOT_TOKEN
   3. Paste the token value which you have copied from the telegram right side of the BOT_TOKEN variable
   4. Save the bot.py file
-
-4. Run the bot.py `python bot.py`
+### Finally
+ Run the bot.py by running the command `python bot.py`
