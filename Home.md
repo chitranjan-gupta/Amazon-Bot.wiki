@@ -14,8 +14,8 @@
 ## Setting up the environment to run the bot locally
 1. Install python interpreter for your system from https://python.org.
 2. Install the python libraries by running the command `pip install -r requirements.txt`.
-3. Add the token value in the environment variable of your system in windows
-     Steps to add the token value in the environment variable of your system in windows : 
+3. Add the token value in the environment variable of your system in windows.
+     ###Steps to add the token value in the environment variable of your system in windows : 
      1. Search 'Environment variables'.
      2. Select the first choice 'Edit System Environment Variables for your account'.
      3. A popup box will open. Click on 'Environment Variables'.
