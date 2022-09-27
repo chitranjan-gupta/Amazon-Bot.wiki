@@ -22,12 +22,12 @@
   4. A window will open. In the Your Section 'Use variables for Your Name' not on system variable section. Click on New.
   5. A Dialog box will open. In the Variable Name Section type 'token'. And in the variable value section paste the token value
   6. Click on ok and ok and ok.
-
-                                        ### OR
-  Edit the paste in the BOT_TOKEN variable in the bot.py
+### OR
+3. Edit the paste in the BOT_TOKEN variable in the bot.py
 ### Steps to edit the BOT_TOKEN variable in the bot.py
   1. Open the bot.py python file inside any text editor
   2. Search for BOT_TOKEN
   3. Paste the token value which you have copied from the telegram right side of the BOT_TOKEN variable
   4. Save the bot.py file
 
+4. Run the bot.py `python bot.py`
