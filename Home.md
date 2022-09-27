@@ -15,10 +15,10 @@
 1. Install python interpreter for your system from https://python.org.
 2. Install the python libraries by running the command `pip install -r requirements.txt`.
 3. Add the token value in the environment variable of your system in windows.
-     ### Steps to add the token value in the environment variable of your system in windows : 
-     1. Search 'Environment variables'.
-     2. Select the first choice 'Edit System Environment Variables for your account'.
-     3. A popup box will open. Click on 'Environment Variables'.
-     4. A window will open. In the Your Section 'Use variables for Your Name' not on system variable section. Click on New.
-     5. A Dialog box will open. In the Variable Name Section type 'token'. And in the variable value section paste the token value
-     6. Click on ok and ok and ok.
+### Steps to add the token value in the environment variable of your system in windows : 
+  1. Search 'Environment variables'.
+  2. Select the first choice 'Edit System Environment Variables for your account'.
+  3. A popup box will open. Click on 'Environment Variables'.
+  4. A window will open. In the Your Section 'Use variables for Your Name' not on system variable section. Click on New.
+  5. A Dialog box will open. In the Variable Name Section type 'token'. And in the variable value section paste the token value
+  6. Click on ok and ok and ok.
