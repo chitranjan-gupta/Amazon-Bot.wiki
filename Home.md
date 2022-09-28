@@ -12,9 +12,12 @@
 9. Copy the token.
 
 ## Setting up the environment to run the bot locally
-1. Install python interpreter for your system from https://python.org.
-2. Install the python libraries by running the command `pip install -r requirements.txt`.
-3. Add the token value in the environment variable of your system in windows or Edit the BOT_TOKEN variable in the bot.py.
+1. Install Git in your system from https://git-scm.com.
+2. Clone this repository by running the command `git clone https://github.com/chitranjan01/Amazon-Bot`.
+3. Install python interpreter for your system from https://python.org.
+4. Enter the Amazon-Bot directory by running the command `cd Amazon-Bot`
+5. Install the python libraries by running the command `pip install -r requirements.txt`.
+6. Add the token value in the environment variable of your system in windows or Edit the BOT_TOKEN variable in the bot.py.
 ### Steps to add the token value in the environment variable of your system in windows : 
   1. Search 'Environment variables'.
   2. Select the first choice 'Edit System Environment Variables for your account'.
