@@ -11,10 +11,10 @@
 
 ## Setting up the environment to run the bot locally
 1. Install Git in your system from https://git-scm.com.
-2. Clone this repository by running the command `git clone https://github.com/chitranjan01/Amazon-Bot`.
+2. Clone this repository by running the command in your terminal or command prompt `git clone https://github.com/chitranjan01/Amazon-Bot`.
 3. Install python interpreter for your system from https://python.org.
-4. Enter the Amazon-Bot directory by running the command `cd Amazon-Bot`
-5. Install the python libraries by running the command `pip install -r requirements.txt`.
+4. Enter the Amazon-Bot directory by running the command in your terminal or command prompt `cd Amazon-Bot`
+5. Install the python libraries by running the command in your terminal or command prompt `pip install -r requirements.txt`.
 6. Add the token value in the environment variable of your system in windows or Edit the BOT_TOKEN variable in the bot.py.
 ### Steps to add the token value in the environment variable of your system in windows : 
   1. Search 'Environment variables'.
@@ -30,4 +30,4 @@
   3. Paste the token value which you have copied from the telegram right side of the BOT_TOKEN variable
   4. Save the bot.py file
 ### Finally
- Run the bot.py by running the command `python bot.py`
+ Run the bot.py by running the command in your terminal or command prompt `python bot.py`
